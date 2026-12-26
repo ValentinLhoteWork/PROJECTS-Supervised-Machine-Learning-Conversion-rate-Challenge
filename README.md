@@ -9,7 +9,7 @@ Model : LogisticRegression
 
     accuracy                           0.99     56916
     macro avg       0.93      0.84     0.88     56916
-    weighted avg    0.99      0.99      0.99    56916
+    weighted avg    0.99      0.99     0.99     56916
 
 [[54883   197]
  [  570  1266]]
@@ -22,9 +22,9 @@ Model : GradientBoostingClassifier
            0       0.99      1.00      0.99     55080
            1       0.86      0.69      0.77      1836
 
-    accuracy                           0.99     56916
+    accuracy                            0.99     56916
     macro avg       0.93      0.84      0.88     56916
-    weighted avg       0.99      0.99      0.99     56916
+    weighted avg    0.99      0.99      0.99     56916
 
 [[54878   202]
  [  573  1263]]
